@@ -1,0 +1,7 @@
+# marine_battle uses only the Python standard library.
+# Tested on Python 3.10+.
+#
+# Standard library modules used:
+#   random, re, json, csv, os, functools, datetime, unittest
+#
+# No third-party packages are required.
